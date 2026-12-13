@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #171815;
+  --color-ink-soft: #31332e;
+  --color-paper: #fffefa;
+  --color-canvas: #f3f2ed;
+  --color-line: #deded7;
+  --color-line-dark: #b6b8ad;
+  --color-muted: #73766c;
+  --color-lime: #d7ed59;
+  --color-olive: #829128;
+  --font-display: "Iowan Old Style", "Baskerville", "Palatino Linotype", Georgia, serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+
+@layer base {
+  html {
+    min-width: 320px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #171815;
+    background: #fffefa;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button,
+  input,
+  select {
+    font: inherit;
+  }
+
+  :where(a[href], button:not(:disabled), select:not(:disabled), [role="button"], summary, input[type="checkbox"]:not(:disabled), input[type="radio"]:not(:disabled), input[type="button"]:not(:disabled), input[type="submit"]:not(:disabled), input[type="reset"]:not(:disabled), input[type="file"]:not(:disabled), input[type="range"]:not(:disabled), input[type="color"]:not(:disabled)) {
+    cursor: pointer;
+  }
+
+  :where(input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="file"]):not([type="range"]):not([type="color"]), textarea) {
+    cursor: text;
+  }
+
+  :where(:disabled, [aria-disabled="true"]) {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid #788828;
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    color: #171815;
+    background: #d7ed59;
+  }
+}
